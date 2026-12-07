@@ -1,22 +1,46 @@
-# Ange en YouTube-länk eller ett video-id när filmen är uppladdad.
-# null visar texten "Videon kommer snart" utan att ladda någon spelare.
+# One entry per episode, in course order.
+# youtube: a full https link or an 11-character video id once the video is uploaded.
+# null shows the poster with "Video coming soon" and loads nothing from YouTube.
+# duration: as YouTube shows it (minutes:seconds, rounded down).
 film-01:
-  title: Från modell till agent
+  title: From Model to Agent
+  summary: The model, the context and the tools
+  anchor: from-model-to-agent
   duration: "10:13"
-  youtube: null
+  youtube: https://youtu.be/fUW7WxpJ-hg
 film-02:
-  title: Claude och Copilot
+  title: Claude and Copilot
+  summary: Same model, different results
+  anchor: claude-and-copilot
   duration: "9:12"
-  youtube: null
+  youtube: https://youtu.be/nouVknApBD4
 film-03:
-  title: Lär känna Claude-appen
+  title: Getting Started with the Claude App
+  summary: Your first chat and your first document
+  anchor: getting-started
   duration: "10:47"
-  youtube: null
+  youtube: https://youtu.be/QpVuySxwjSA
 film-04:
-  title: Arbeta i projekt
-  duration: "12:33"
-  youtube: null
+  title: Working with Projects
+  summary: Shared files, instructions and threads
+  anchor: projects
+  duration: "12:34"
+  youtube: https://youtu.be/1Vmz_HLcbwQ
 film-05:
-  title: Koppla Claude till Microsoft 365
-  duration: "5:54"
-  youtube: null
+  title: Connect Claude to Microsoft 365
+  summary: Find and reply to an email in Outlook
+  anchor: connectors
+  duration: "5:55"
+  youtube: https://youtu.be/Nh90kPV71GA
+film-06:
+  title: Use and Create Skills
+  summary: A ready-made skill, your own and an uploaded one
+  anchor: skills
+  duration: "9:56"
+  youtube: https://youtu.be/rtl1jKU0btA
+film-07:
+  title: Schedule Tasks and Review the Results
+  summary: A daily task in Outlook, then tips for working with Claude
+  anchor: scheduled-tasks
+  duration: "8:42"
+  youtube: https://youtu.be/dC2C8F-TfiU

@@ -1,12 +1,13 @@
-site_name: Claude – grundkurs
-site_description: Lär känna Claude med korta filmer, praktiska övningar och filer att prova med.
+site_name: Claude App Fundamentals
+site_description: A beginner course in the Claude app, with short videos, hands-on exercises and practice files.
 site_author: Joel Thyberg
 site_url: https://tyto-official.github.io/claude-course/
-copyright: Joel Thyberg · TyTo
+copyright: Joel Thyberg
 
 theme:
   name: material
-  language: sv
+  custom_dir: overrides
+  language: en
   font: false
   icon:
     logo: material/school-outline
@@ -21,14 +22,19 @@ theme:
     accent: custom
 
 nav:
-  - Grundkurs: index.md
+  - Contents: index.md
 
 plugins:
   - search:
-      lang: sv
+      lang: en
 
 hooks:
   - scripts/course_hooks.py
+
+# mkdocs serve also rebuilds when the episode data or hooks change.
+watch:
+  - data
+  - scripts
 
 extra_css:
   - stylesheets/course.css

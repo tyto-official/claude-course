@@ -1,0 +1,25 @@
+# Driftmöte om dubbel skanning
+
+**Lyserno · 29 oktober 2026 · Protokoll DR-2026-31**  
+Närvarande: lagerchef, transportansvarig, passledare och mottagningsansvarig i Göteborg.
+
+## Beslut
+
+Försöket börjar den 9 november och gäller Göteborgsrutten. Packaren skannar kollit vid packbordet som vanligt. Vid lastporten skannar utlastaren samma kolli igen innan transportören kvitterar hämtningen. Misslyckas skanningen går kollit till väntzonen för kontroll.
+
+Lagerchefen godkände försöket för två veckor. Det ordinarie arbetssättet gäller på övriga rutter. Rapporten för tredje kvartalet används som bakgrund; försöket följs upp mot de två veckorna närmast före start.
+
+## Vem gör vad
+
+| Uppgift | Ansvarig | Klart |
+| --- | --- | --- |
+| Märka väntzonen vid lastporten med skylten GUL-4 | Passledaren | 6 november |
+| Testa reservskrivaren med de etiketter som används på Göteborgsrutten | Lagerteknik | 6 november |
+| Samla tid per lastning och antal etikettfel | Transportansvarig | 24 november |
+| Besluta om försöket ska fortsätta | Lagerchefen | 30 november |
+
+Passledaren noterar om en extra skanning fördröjer hämtningen. Vid kö efter kl. 14 antecknar passledaren både antalet väntande kollin och om någon etikett behövde skrivas om.
+
+## Öppen fråga
+
+Vi behöver ta reda på om reservskrivaren kan stå kvar vid porten under nästa sortimentsbyte. Lagerteknik återkommer efter försöket. Ingen ny skrivare beställdes på mötet.

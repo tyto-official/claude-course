@@ -1,16 +1,16 @@
-# Claude – grundkurs
+# Claude App Fundamentals
 
-Kurssida med MkDocs Material. Filmerna lagras på YouTube; text och övningsfiler publiceras på GitHub Pages.
+Course site built with MkDocs Material. The videos are hosted on YouTube; the text and practice files are published on GitHub Pages.
 
-- Webbplats: <https://tyto-official.github.io/claude-course/>
-- Innehåll: `docs/index.md`
-- Filmlänkar: `data/videos.yml`
-- Utseende: `docs/stylesheets/course.css`
-- Publicering: `.github/workflows/publish.yml`
+- Site: <https://tyto-official.github.io/claude-course/>
+- Content: `docs/index.md`
+- Episodes and video links: `data/videos.yml`
+- Look and feel: `docs/stylesheets/course.css`
+- Publishing: `.github/workflows/publish.yml`
 
-## Arbeta lokalt
+## Work locally
 
-Använd Python 3.12 och en virtuell miljö. På Windows:
+Use Python 3.12 and a virtual environment. On Windows:
 
 ```powershell
 python -m venv .venv
@@ -18,31 +18,37 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m mkdocs serve
 ```
 
-På macOS och Linux är sökvägen till Python i miljön `.venv/bin/python`.
+On macOS and Linux, the Python path in the environment is `.venv/bin/python`.
 
-## Lägg till en film
+## Add a video
 
-Ladda upp filmen på YouTube och tillåt inbäddning. Ändra sedan `youtube: null` för rätt film i `data/videos.yml` till filmens fullständiga https-länk eller dess video-id. Behåll titel och längd i samma post.
+Upload the video to YouTube and allow embedding. Then change `youtube: null` for that episode in `data/videos.yml` to the video's full https link or its 11-character id. Keep the title, summary, anchor and duration in the same entry.
 
-Om värdet är `null` visar sidan att filmen kommer senare. Med en giltig länk får sidan en spelknapp och en länk till YouTube. Inbäddningen använder `youtube-nocookie.com` och laddas först när deltagaren trycker på spela. Ingen YouTube-kod eller miniatyrbild laddas innan dess.
+While the value is `null`, the page shows the episode's poster with "Video coming soon". With a valid link, the poster becomes a play button with a link to YouTube below it. The player uses `youtube-nocookie.com` and loads only when the learner presses play, so no YouTube code or thumbnail is loaded before that. The video plays in English; viewers choose English or Swedish subtitles in the player.
 
-## Kontrollera ändringen
+Each episode needs a poster at `docs/assets/posters/film-NN.webp` (960 × 540), a heading with the episode's anchor and one `<!-- video:film-NN -->` marker in `docs/index.md`. The build stops if any of these is missing.
+
+## Check a change
 
 ```powershell
 .\.venv\Scripts\python.exe -m mkdocs build --strict
 .\.venv\Scripts\python.exe scripts/check_site.py
 ```
 
-Bygget kontrollerar även filmlänkarnas format. Länkkontrollen går igenom den byggda sidans interna länkar, ankare och nedladdningar. Den kontrollerar inte externa webbplatser eller om en YouTube-film tillåter inbäddning.
+The build also checks the video links and the episode data. The link check goes through internal links, anchors and downloads in the built site. It doesn't check external sites or whether a YouTube video allows embedding.
 
 ## CI/CD
 
-Pull requests bygger sidan och kontrollerar länkarna. Ändringar i `main` och manuell körning på `main` kör samma kontroller och publicerar därefter byggresultatet med GitHubs Pages-actions. Ett misslyckat bygge publiceras inte. Flödet använder GitHubs inbyggda token; ingen egen publiceringsnyckel behövs.
+Pull requests build the site and check the links. Changes to `main`, and manual runs on `main`, run the same checks and then publish the build with GitHub's Pages actions. A failed build is not published. The workflow uses GitHub's built-in token, so no separate publishing key is needed.
 
-GitHub Pages ska ha **GitHub Actions** som publiceringskälla i repots inställningar. Publiceringsjobbet använder miljön `github-pages` och körs bara från `main`.
+In the repository settings, GitHub Pages must use **GitHub Actions** as its source. The publishing job uses the `github-pages` environment and only runs from `main`.
 
-## Övningsmaterial
+## Practice files
 
-Rapporterna handlar om det påhittade företaget Lyserno och kommer från kursens befintliga övningsmaterial. Startpaketet för avsnitt 4 innehåller Q2 2025, Q2 2026 och Q3 2025. Rapporten för Q3 2026 hämtas separat och läggs till under övningen.
+The reports and meeting notes are about Lyserno, a fictional company, and are in Swedish, as in the videos. The starter folder for episode 4 contains Q2 2025, Q2 2026 and Q3 2025. The Q3 2026 report is downloaded separately and added during the exercise.
 
-Publiceringsrepot innehåller bara kurssidan och avsedda övningsfiler. Videor, råinspelningar och lokala inställningar hör till produktionen och ignoreras av Git.
+## Fonts and images
+
+Headings use Caveat, licensed under the SIL Open Font License (`docs/assets/fonts/OFL.txt`). The posters and the hero image are the episode thumbnails: the Claude app's home screen with the episode title in the message box and drawings from the videos.
+
+The repository holds only the course site and its practice files. Videos, raw recordings and local settings belong to the production and are ignored by Git.

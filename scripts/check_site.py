@@ -30,7 +30,7 @@ class PageLinks(HTMLParser):
 
 def main():
     if not (ROOT / "index.html").is_file():
-        sys.exit("Bygg sidan med mkdocs build innan länkarna kontrolleras.")
+        sys.exit("Build the site with mkdocs build before checking links.")
     pages = {}
     for path in ROOT.rglob("*.html"):
         parser = PageLinks()
@@ -50,19 +50,19 @@ def main():
                 path = "/" + path[len(BASE_PATH):]
             target = (ROOT / path.lstrip("/")).resolve()
             if not target.is_relative_to(ROOT.resolve()):
-                errors.append(f"{page.name}: länk utanför webbplatsen: {link}")
+                errors.append(f"{page.name}: link outside the site: {link}")
                 continue
             if target.is_dir():
                 target /= "index.html"
             if not target.is_file():
-                errors.append(f"{page.name}: fil saknas: {link}")
+                errors.append(f"{page.name}: missing file: {link}")
             elif resolved.fragment and target in pages:
                 if unquote(resolved.fragment) not in pages[target].anchors:
-                    errors.append(f"{page.name}: ankare saknas: {link}")
+                    errors.append(f"{page.name}: missing anchor: {link}")
             checked += 1
     if errors:
         sys.exit("\n".join(errors))
-    print(f"Kontrollerade {checked} interna länkar i {len(pages)} HTML-filer.")
+    print(f"Checked {checked} internal links in {len(pages)} HTML files.")
 
 
 if __name__ == "__main__":

@@ -1,331 +1,482 @@
 ---
-title: Claude i praktiken
+title: Claude App Fundamentals
 ---
 
 <div class="course-hero" markdown="1">
 
 <div class="course-hero__copy" markdown="1">
 
-<p class="course-eyebrow">Grundkurs med Joel Thyberg</p>
+<p class="course-eyebrow">A beginner course with Joel Thyberg</p>
 
-# Claude i praktiken
+# Claude App Fundamentals
 
-Förstå hur en AI-agent arbetar, prova själv i Claude-appen och bygg ett projekt med samma underlag som i filmen.
+Learn how an AI agent works, then follow along in the Claude app: chats, projects, connectors, skills and scheduled tasks. Each episode comes with the prompts and files used in the video.
 
-<p class="course-facts">5 avsnitt · 49 minuter film</p>
+<!-- course:facts -->
 
-[Börja med grunderna](#fran-modell-till-agent){ .md-button .md-button--primary }
-[Hämta övningsfiler](#ovningsfiler){ .md-button }
+[Start with episode 1](#from-model-to-agent){ .md-button .md-button--primary }
+[Practice files](#practice-files){ .md-button }
 
 </div>
 
 <figure class="course-hero__art">
-  <img src="assets/kitchen.webp" alt="En handritad kock vid arbetsbänken med en orderlapp, en receptbok och en ugn." width="760" height="580" fetchpriority="high">
-  <figcaption>Bilden kommer från film 1, Från modell till agent.</figcaption>
+  <img src="assets/hero-claude.webp" alt="The Claude app's home screen with 'Welcome to Claude App Fundamentals' typed in the message box, and a hand-drawn chef standing behind it." width="1200" height="900" fetchpriority="high">
 </figure>
 
 </div>
 
 <div class="course-intro" markdown="1">
 
-Se filmen, hämta underlaget och kopiera frågorna när du vill prova själv. Filmerna är på engelska med svensk undertext. Därför står frågorna på engelska även här. Lyserno, företaget i övningarna, är påhittat.
-
-Du behöver ett Claude-konto för att följa med i appen. Samma fråga kan ge ett annat svar än i filmen. Använd kontrollpunkterna för att jämföra innehållet med underlaget.
+Watch an episode, then try it yourself with the same prompts and files. You need a Claude account to follow along in the app. Claude may answer differently than in the video, so use the checkpoints to compare the result with the source material. Lyserno, the company in the exercises, is fictional.
 
 </div>
 
-<nav class="course-outline" aria-label="Kursens avsnitt">
-  <a href="#fran-modell-till-agent"><span class="course-outline__number">01</span><span><strong>Från modell till agent</strong><small>Modellen, kontexten och verktygen · 10:13</small></span></a>
-  <a href="#claude-och-copilot"><span class="course-outline__number">02</span><span><strong>Claude och Copilot</strong><small>Samma modell, olika förutsättningar · 9:12</small></span></a>
-  <a href="#lar-kanna-claude-appen"><span class="course-outline__number">03</span><span><strong>Lär känna Claude-appen</strong><small>Din första chatt och ditt första dokument · 10:47</small></span></a>
-  <a href="#arbeta-i-projekt"><span class="course-outline__number">04</span><span><strong>Arbeta i projekt</strong><small>Underlag, instruktioner och återkommande arbete · 12:33</small></span></a>
-  <a href="#koppla-microsoft-365"><span class="course-outline__number">05</span><span><strong>Koppla Claude till Microsoft 365</strong><small>Sök efter och svara på ett testmejl · 5:54</small></span></a>
-</nav>
+<!-- course:episodes -->
 
-## Från modell till agent { #fran-modell-till-agent }
+## From Model to Agent { #from-model-to-agent }
 
-<p class="course-section-label">Avsnitt 01 · Förstå grunderna</p>
+<p class="course-section-label">Episode 01 · The basics</p>
 
 <!-- video:film-01 -->
 
-En språkmodell kan analysera och skriva text. För att läsa en fil, söka information eller skapa ett dokument behöver den ett system runt sig. I filmen använder vi ett kök som liknelse för hur delarna hänger ihop.
+A language model can analyse and write text. To read a file, search for information or create a document, it needs a system around it. The video uses a kitchen to show how the parts fit together.
 
-| Del | Vad den gör | Bilden från filmen |
+| Part | What it does | In the kitchen |
 | --- | --- | --- |
-| Modell | Tolkar det du skickar och skapar ett svar. | Kocken |
-| Instruktioner | Beskriver uppgiften och hur arbetet ska göras. | Husets regler och orderlappen |
-| Kontext | Informationen modellen har framför sig i arbetet. | Arbetsbänken |
-| Verktyg | Utför saker, till exempel läser filer eller söker på nätet. | Ugn och annan köksutrustning |
-| Skills | Beskriver hur en viss typ av uppgift ska göras. | Receptpärmen |
-| Minne | Sparar information som kan användas senare. | Anteckningsboken |
+| Model | Interprets what you send and writes an answer. | The chef |
+| Instructions | Describe the task and how it should be done. | The house rules and the order slip |
+| Context | The information the model has in front of it while it works. | The counter |
+| Tools | Do things, such as reading files or searching the web. | The oven and other equipment |
+| Skills | Describe how a certain type of task should be done. | The recipe binder |
+| Memory | Saves information that can be used later. | The notebook |
 
-När modellen och systemet arbetar mot ett mål, utför steg och kontrollerar resultatet har vi det vi i kursen kallar en AI-agent.
+When the model and the system work towards a goal, carry out steps and check the result, we have what this course calls an AI agent.
 
-### Fundera själv
+### Think it through
 
-Tänk dig att du vill jämföra tre offerter och få en tabell med priser och villkor.
+Say you want to compare three quotes and get a table with prices and terms.
 
-1. Vilket underlag behöver Claude?
-2. Vad ska den färdiga tabellen innehålla?
-3. Hur kan du kontrollera att resultatet stämmer?
+1. What material does Claude need?
+2. What should the finished table contain?
+3. How can you check that the result is right?
 
-Du behöver inte öppna appen ännu. Försök beskriva uppgiften så att det går att avgöra när den är klar.
+You don't need to open the app yet. Try to describe the task so clearly that you can tell when it's done.
 
-Ett säkert formulerat svar kan innehålla fel. Kontrollera uppgifter som spelar roll mot underlaget. Instruktioner hjälper modellen att göra rätt, men ersätter inte behörigheter och kontroller.
+An answer can sound confident and still be wrong. Check the details that matter against the source. Instructions help the model do the right thing, but they don't replace permissions and checks.
 { .course-takeaway }
 
-## Claude och Copilot { #claude-och-copilot }
+## Claude and Copilot { #claude-and-copilot }
 
-<p class="course-section-label">Avsnitt 02 · Skilj på modellen och appen</p>
+<p class="course-section-label">Episode 02 · The model and the app</p>
 
 <!-- video:film-02 -->
 
-En modell och en app är olika saker. Anthropic utvecklar Claude-modellerna och appar som använder dem. Copilot är Microsofts namn på flera AI-produkter, där modeller ingår som en del av systemet.
+A model and an app are different things. Anthropic makes the Claude models and the apps that use them. Copilot is Microsoft's name for several AI products, where models are one part of the system.
 
-Samma modell kan ge olika resultat i två appar. Instruktionerna, verktygen, behörigheterna och underlaget runt modellen påverkar vad den kan göra. I köksbilden är det samma kock i olika kök.
+The same model can give different results in two apps. The instructions, tools, permissions and material around the model decide what it can do. In the kitchen picture, it's the same chef in different kitchens.
 
-### Utgå från arbetsuppgiften
+### Start from the task
 
-När du väljer var du ska göra en uppgift, kontrollera:
+When you decide where to do a task, check:
 
-- Finns underlaget där, eller behöver du bifoga det?
-- Kan appen skapa det resultat du vill ha, till exempel ett dokument eller ett kalkylark?
-- Har du tillgång till de kopplingar och funktioner som behövs?
-- Hur ska du granska resultatet?
+- Is the material already there, or do you need to attach it?
+- Can the app create the result you want, such as a document or a spreadsheet?
+- Do you have access to the connections and features the task needs?
+- How will you review the result?
 
-Vilka funktioner du ser beror bland annat på konto, licens och organisationens inställningar.
+Which features you see depends on your account, your licence and your organisation's settings.
 
-### Fundera själv
+### Think it through
 
-Välj en återkommande uppgift från ditt arbete. Skriv ner vilket underlag som behövs och vilket resultat du vill få. Använd sedan frågorna ovan för att bedöma vilken app som passar uppgiften.
+Pick a task you do regularly at work. Write down what material it needs and what result you want. Then use the questions above to decide which app suits the task.
 
-Modellnamnet berättar inte allt. Se också vilket underlag och vilka verktyg appen faktiskt kan använda.
+The model's name doesn't tell you everything. Look at what material and tools the app can actually use.
 { .course-takeaway }
 
-## Lär känna Claude-appen { #lar-kanna-claude-appen }
+## Getting Started with the Claude App { #getting-started }
 
-<p class="course-section-label">Avsnitt 03 · Skriv, följ upp och använd filer</p>
+<p class="course-section-label">Episode 03 · Write, follow up and use files</p>
 
 <!-- video:film-03 -->
 
-Börja på [Claudes nedladdningssida](https://claude.com/download). Installera appen för din dator och logga in med det konto du ska använda. Har du ett konto genom jobbet följer du arbetsplatsens anvisningar.
+Start on [Claude's download page](https://claude.com/download). Install the app for your computer and sign in with the account you'll use. If you have an account through work, follow your workplace's instructions.
 
-I filmen tittar vi på modellval, filuppladdning, historik och inställningar. Namn och placeringar kan ändras när appen uppdateras.
+The video covers choosing a model, uploading files, finding your chats and the settings. Names and menus can move when the app is updated.
 
-### Skriv din första fråga
+### Write your first prompt
 
-<p class="course-time">3:16 i filmen</p>
+<p class="course-time">3:16 in the video</p>
 
-Starta en ny chatt och be om ett kort mejlutkast:
+Start a new chat and ask for a short email draft:
 
 ```text
 Draft a short email inviting the team to a meeting about Lyserno's showroom deliveries. Leave the date and time blank.
 ```
 
-Klicka på **Edit** vid din första fråga och lägg till den här meningen sist. Skicka frågan igen.
+Click **Edit** on your first prompt and add this sentence at the end, with your own name in place of the brackets. Send the prompt again.
 
 ```text
-Sign the email with my name, Joel.
+Sign the email with my name, [your name].
 ```
 
-Fortsätt sedan med en ny fråga i samma chatt:
+Then continue with a new prompt in the same chat:
 
 ```text
 Make it shorter and friendlier. Keep the date and time blank.
 ```
 
-Kontrollera att mejlet blev kortare, att datum och tid fortfarande är tomma och att namnet står kvar.
+Check that the email got shorter, that the date and time are still blank and that your name is still there.
 
-### Prova diktering och röstläge
+### Try dictation and voice mode
 
-<p class="course-time">5:06 i filmen</p>
+<p class="course-time">5:06 in the video</p>
 
-Klicka på mikrofonen och säg det här. Claude skriver in orden i chattrutan så att du kan läsa dem innan du skickar.
+Click the microphone and say this. Claude types your words into the chat box, so you can read them before you send.
 
 ```text
 Write a short note to my team. Say they did a good job.
 ```
 
-Öppna sedan röstläget och prova samma fråga som i filmen:
+Then open voice mode and try the same question as in the video:
 
 ```text
 How can I start a team meeting?
 ```
 
-### Sammanfatta en rapport
+### Summarise a report
 
-<p class="course-time">6:05 i filmen</p>
+<p class="course-time">6:05 in the video</p>
 
-[Hämta kvartalsrapporten för Q3 2026](downloads/film-03/kvartalsrapport-q3-2026.pdf){ .md-button download="kvartalsrapport-q3-2026.pdf" }
+[Download the Q3 2026 quarterly report](downloads/film-03/kvartalsrapport-q3-2026.pdf){ .md-button download="kvartalsrapport-q3-2026.pdf" }
 
-1. Starta en ny chatt och bifoga rapporten med plusknappen.
-2. Be Claude sammanfatta den:
+1. Start a new chat and attach the report with the plus button.
+2. Ask Claude to summarise it:
 
     ```text
     Summarise this Swedish report in English in five short bullet points for a colleague who missed the meeting.
     ```
 
-3. Kontrollera siffrorna i svaret mot rapporten. Titta särskilt på antal kollin och andelen leveranser i tid.
-4. Be om ett dokument som går att dela:
+3. Check the figures in the answer against the report. Look especially at the number of parcels and the share of on-time deliveries.
+4. Ask for a document you can share:
 
     ```text
     Turn this summary into an editable one-page document titled 'Lyserno Q3 Brief'.
     ```
 
-Öppna resultatet och prova att redigera eller ladda ner det om funktionen finns på ditt konto.
+Open the result and try editing or downloading it, if your account has that feature.
 
-??? note "Kontrollpunkter för övningsrapporten"
-    På sidan 3 står det att Lyserno skickade 2 490 kollin, varav 2 422 kom i tid. Det är 97,3 procent, under målet på 98 procent. September stod för 36 av kvartalets 68 sena leveranser. Kontrollera också att Claude inte påstår sig veta något som rapporten inte säger.
+??? note "Checkpoints for the report"
+    Page 3 says that Lyserno shipped 2,490 parcels, of which 2,422 arrived on time. That's 97.3 percent, below the 98 percent target. September accounted for 36 of the quarter's 68 late deliveries. Also check that Claude doesn't claim to know things the report doesn't say.
 
-Fortsätt i samma chatt när du förbättrar samma uppgift. Börja gärna en ny chatt när du byter ämne.
+Stay in the same chat while you improve the same task. Start a new chat when you change topic.
 { .course-takeaway }
 
-## Arbeta i projekt { #arbeta-i-projekt }
+## Working with Projects { #projects }
 
-<p class="course-section-label">Avsnitt 04 · Samla återkommande arbete</p>
+<p class="course-section-label">Episode 04 · Keep recurring work together</p>
 
 <!-- video:film-04 -->
 
-En chatt passar för en avgränsad fråga. Ett projekt passar när flera uppgifter hör ihop eller när du vill komma tillbaka till samma arbete med gemensamt underlag och instruktioner.
+A chat suits a single, well-defined question. A project suits work where several tasks belong together, or where you come back to the same work with shared files and instructions.
 
-Filmen visar projektvyn med ett huvudsamtal och trådar. Huvudsamtalet kan lämna större uppgifter till trådar som arbetar med dem och rapporterar tillbaka. Funktionen kan se annorlunda ut eller saknas på ditt konto. [Läs om tillgång och projekt hos Anthropic](https://code.claude.com/docs/en/claude-projects).
+The video shows the project view with a main conversation and threads. The main conversation can hand larger tasks to threads, which work on them and report back. The feature may look different or be missing on your account. [Read about projects in Anthropic's documentation](https://code.claude.com/docs/en/claude-projects).
 
-### Förbered underlaget
+### Prepare the files
 
-[Hämta startmappen med kvartalsrapporter](downloads/film-04/kvartalsrapporter-start.zip){ .md-button .md-button--primary download="kvartalsrapporter-start.zip" }
+[Download the starter folder with the quarterly reports](downloads/film-04/kvartalsrapporter-start.zip){ .md-button .md-button--primary download="kvartalsrapporter-start.zip" }
 
-Packa upp zip-filen. Mappen `Kvartalsrapporter` innehåller tre PDF:er i undermapparna `Q2` och `Q3`. Om du vill hämta dem en och en finns de under [övningsfiler](#ovningsfiler). Rapporten för Q3 2026 lägger du till senare, precis som i filmen.
+Unzip the file. The folder `Kvartalsrapporter` holds three PDFs in the subfolders `Q2` and `Q3`. To download them one by one, see [practice files](#practice-files). You add the Q3 2026 report later, just like in the video.
 
-### Skapa projektet
+### Create the project
 
-<p class="course-time">3:44 i filmen</p>
+<p class="course-time">3:44 in the video</p>
 
-1. Öppna **Projects** och klicka på **New project**.
-2. Ge projektet namnet `Lyserno - Quarterly Delivery Review`.
-3. Beskriv arbetet:
+1. Open **Projects** and click **New project**.
+2. Name the project `Lyserno - Quarterly Delivery Review`.
+3. Describe the work:
 
     ```text
     Prepare our showroom delivery review for each quarterly operations meeting.
     ```
 
-4. Välj **Context → + → Upload folder**, välj den uppackade mappen `Kvartalsrapporter` och klicka på **Create project**.
-5. Öppna projektets inställningar via kugghjulet. Lägg in följande under **Memory → Project instructions** och spara:
+4. Choose **Context → + → Upload folder**, pick the unzipped folder `Kvartalsrapporter` and click **Create project**.
+5. Open the project settings with the gear icon. Add this under **Memory → Project instructions** and save:
 
     ```text
     Keep the quarterly slide decks visually consistent. Use the same colours, fonts and layout as the previous deck when one is available.
     ```
 
-### Gör genomgången för Q2
+### Prepare the Q2 review
 
-<p class="course-time">6:56 i filmen</p>
+<p class="course-time">6:56 in the video</p>
 
-Skriv i projektets huvudsamtal:
+Write in the project's main conversation:
 
 ```text
 Prepare a five-slide deck for our Q2 operations meeting. Compare Q2 2026 with Q2 2025. Cover the headline result, shipment volume, monthly on-time delivery against the 98% target, reasons for delays, and two questions for the team to discuss.
 ```
 
-Följ arbetet i tråden om projektvyn har den funktionen. När presentationen är klar kontrollerar du siffrorna mot rapporterna och granskar att bilderna går att läsa.
+Follow the work in the thread, if your project view has threads. When the deck is ready, check the figures against the reports and make sure the slides are easy to read.
 
-Öppna sedan tråden under **Threads** och prova att ändra den första diskussionsfrågan på bild 5:
+Then open the thread under **Threads** and change the first discussion question on slide 5:
 
 ```text
 The carrier will join our meeting. On slide 5, replace the first discussion question with: "Did our pickup schedule match the busiest days in June?"
 ```
 
-### Kom tillbaka nästa kvartal
+### Come back next quarter
 
-<p class="course-time">9:58 i filmen</p>
+<p class="course-time">9:58 in the video</p>
 
-[Hämta rapporten för Q3 2026](downloads/film-03/kvartalsrapport-q3-2026.pdf){ .md-button download="kvartalsrapport-q3-2026.pdf" }
+[Download the Q3 2026 report](downloads/film-03/kvartalsrapport-q3-2026.pdf){ .md-button download="kvartalsrapport-q3-2026.pdf" }
 
-Lägg till rapporten i mappen `Q3` i projektets **Context**. Be sedan om nästa presentation i huvudsamtalet:
+Add the report to the `Q3` folder in the project's **Context**. Then ask for the next deck in the main conversation:
 
 ```text
 The Q3 report is now in. Create a new five-slide deck for our Q3 operations meeting. Compare Q3 2026 with Q3 2025.
 ```
 
-Jämför presentationerna. Följde Claude instruktionen om färger, typsnitt och upplägg? Kontrollera sedan slutsatsen över båda kvartalen:
+Compare the two decks. Did Claude follow the instruction about colours, fonts and layout? Then check the conclusion across both quarters:
 
 ```text
 Looking at both presentations, how did our delivery performance change from Q2 to Q3 in 2026? Give me one takeaway for the next operations meeting.
 ```
 
-??? note "Kontrollpunkter för kvartalsrapporterna"
-    | Kvartal | Kollin | Leveranser i tid | Sena kollin |
+??? note "Checkpoints for the quarterly reports"
+    | Quarter | Parcels | On time | Late parcels |
     | --- | ---: | ---: | ---: |
-    | Q2 2025 | 2 150 | 96,4 % | 78 |
-    | Q2 2026 | 2 340 | 97,9 % | 48 |
-    | Q3 2025 | 2 310 | 96,3 % | 86 |
-    | Q3 2026 | 2 490 | 97,3 % | 68 |
+    | Q2 2025 | 2,150 | 96.4% | 78 |
+    | Q2 2026 | 2,340 | 97.9% | 48 |
+    | Q3 2025 | 2,310 | 96.3% | 86 |
+    | Q3 2026 | 2,490 | 97.3% | 68 |
 
-    Mellan Q2 och Q3 2026 ökade volymen från 2 340 till 2 490 kollin, medan andelen i tid sjönk från 97,9 till 97,3 procent. Båda kvartalen låg under målet på 98 procent. Har Claude angett en orsak till en enskild månads förseningar? Se efter om rapporten faktiskt delar upp orsakerna per månad.
+    From Q2 to Q3 2026, volume rose from 2,340 to 2,490 parcels, while the on-time share fell from 97.9 to 97.3 percent. Both quarters were below the 98 percent target. If Claude gives a reason for one month's delays, check whether the report actually breaks the reasons down by month.
 
-Lägg gemensamt underlag och återkommande instruktioner i projektet. Kontrollera varje nytt resultat även när tidigare uppgifter blev rätt.
+Put shared files and recurring instructions in the project. Check every new result, even when earlier ones were right.
 { .course-takeaway }
 
-## Koppla Claude till Microsoft 365 { #koppla-microsoft-365 }
+## Connect Claude to Microsoft 365 { #connectors }
 
-<p class="course-section-label">Avsnitt 05 · Connectors och Outlook</p>
+<p class="course-section-label">Episode 05 · Connectors and Outlook</p>
 
 <!-- video:film-05 -->
 
-Med en connector kan Claude till exempel leta upp mejl i Outlook. I filmen kopplar vi Microsoft 365, letar upp ett mejl och svarar i samma tråd. För att göra exakt som i filmen behöver du ett testkonto där kopplingen och verktyget för att skicka mejl är tillåtna. [Läs om Microsoft 365-kopplingen hos Anthropic](https://support.claude.com/en/articles/15183774-connect-to-microsoft-365).
+With a connector, Claude can, for example, find emails in Outlook. In the video, we connect Microsoft 365, find an email and reply in the same thread. To do exactly what the video shows, you need a test account where the connector and the tool for sending email are allowed. [Read about the Microsoft 365 connector](https://support.claude.com/en/articles/15183774-connect-to-microsoft-365).
 
-### Förbered testmejlet
+### Prepare the test email
 
-<p class="course-time">1:51 i filmen</p>
+<p class="course-time">1:51 in the video</p>
 
-[Hämta exempelmejlet ”Faulty product”](downloads/film-05/faulty-product.txt){ .md-button download="faulty-product.txt" }
+[Download the sample email "Faulty product"](downloads/film-05/faulty-product.txt){ .md-button download="faulty-product.txt" }
 
-1. Skicka övningsmejlet till en Outlook-inkorg du använder för test. Använd ämnesraden `Faulty product` och se till att mejlet kom in i dag, eftersom frågan i filmen söker på dagens mejl.
-2. Följ filmen via **Plugins → Connectors → Show all → Microsoft 365**. Välj **Add** och logga in med testkontot. Om kopplingen är spärrad kan du göra övningen utan Outlook längre ner.
+1. Send the sample email to an Outlook inbox you use for testing. Use the subject line `Faulty product` and make sure it arrives today, because the prompt in the video asks about today's emails.
+2. Follow the video through **Plugins → Connectors → Show all → Microsoft 365**. Choose **Add** and sign in with the test account. If the connector is blocked, you can do the exercise without Outlook further down.
 
-### Hitta mejlet och svara
+### Find the email and reply
 
-<p class="course-time">3:44 i filmen</p>
+<p class="course-time">3:44 in the video</p>
 
-Starta en ny chatt. Kopiera frågan från filmen:
+Start a new chat and copy the prompt from the video:
 
 ```text
 What emails did I get in Outlook today? Give me a quick summary and flag anything that needs a reply.
 ```
 
-Kontrollera att Claude hittar `Faulty product` och att svaret gäller lampan som har slutat fungera. Om du vill följa även sändningssteget i filmen, kontrollera först att både avsändare och mottagare är dina testkonton. Den här frågan kan skicka ett riktigt mejl:
+Check that Claude finds `Faulty product` and that the summary is about the lamp that has stopped working. If you also want to follow the sending step, first make sure both the sender and the recipient are your own test accounts. This prompt can send a real email:
 
 ```text
 Reply to that email. Keep it short and say we'll look into it today and get back to them by noon tomorrow.
 ```
 
-Öppna **Skickat** i Outlook och kontrollera att svaret ligger i samma tråd. Om du hellre granskar ett utkast, använd frågan nedan i stället.
+Open **Sent** in Outlook and check that the reply is in the same thread. If you'd rather review a draft first, use the prompt below instead.
 
-### Prova utan att skicka något
+### Try it without sending anything
 
-Öppna en ny chatt och bifoga exempelmejlet. Uppgiften går att göra även utan en Outlook-koppling.
+Open a new chat and attach the sample email. This works without the Outlook connector.
 
 ```text
 Summarise the attached email and tell me if it needs a reply. Draft a short reply saying we'll look into it today and get back by noon tomorrow. Do not send anything.
 ```
 
-## Övningsfiler { #ovningsfiler }
+A connector lets Claude act in your own account. Try it with a test account first, and ask for a draft when you want to read the reply before it goes out.
+{ .course-takeaway }
 
-Här är underlaget samlat. Välj startpaketet om du vill ha mappstrukturen från projektfilmen. Alla rapporter går också att hämta som enskilda PDF:er.
+## Use and Create Skills { #skills }
 
-| Fil | Användning |
+<p class="course-section-label">Episode 06 · Skills and plugins</p>
+
+<!-- video:film-06 -->
+
+A skill is a written description of how a task should be done. It lives in a folder, and the main file is called `SKILL.md`. At the top are the skill's name and a short description of what it does and when to use it. Claude first sees only the names and descriptions, and reads the rest when a task fits.
+
+There are three ways to start a skill: Claude picks it by itself, you mention it in your prompt, or you type a slash and the skill's name. A skill can also be set up so that only you can start it.
+
+### Add a ready-made skill
+
+<p class="course-time">2:13 in the video</p>
+
+1. Open **Plugins** and search for `internal-comms`, a skill from Anthropic for internal messages such as weekly updates and newsletters.
+2. Open it. Under **Files**, you can see `SKILL.md` and an example file for each type of message.
+3. Click **Add**.
+
+### Write a team update with the skill
+
+<p class="course-time">3:18 in the video</p>
+
+[Download sample meeting notes](downloads/film-06/meeting-notes-double-scanning.txt){ .md-button download="meeting-notes-double-scanning.txt" }
+
+The notes are in Swedish, like the ones in the video. Start a new chat and drag in the file. Type a slash, choose **internal-comms** in the list and ask for the update:
+
+```text
+Write a short weekly update for the logistics team based on these notes.
+```
+
+Open the steps above the answer and check that Claude loaded `internal-comms`. The update should follow the skill's template and be in English, even though the notes were in Swedish.
+
+### Before you write your own
+
+<p class="course-time">4:11 in the video</p>
+
+- The content should come from you. An AI can help with wording and structure, but the rules should be your own way of working.
+- Only write what Claude doesn't already know. Would Claude get it wrong without this line? If not, cut it.
+- Don't make a skill for everything. If Claude already does the task well, a skill can make it worse.
+- Use an instruction for what applies almost every time, and a skill for what is only needed now and then.
+- Give each skill a clear name, and a description that doesn't look like any other skill's.
+
+### Create a skill for customer replies
+
+<p class="course-time">5:42 in the video</p>
+
+In **Plugins**, choose **Add → Create a plugin**. Give it a name and a description that says what it does and when it fits. Open `SKILL.md` and replace the text with your own. This version has the same rules as the one in the video:
+
+``` { .text .course-file title="SKILL.md" }
+---
+name: customer-replies
+description: Short, friendly replies to Lyserno customers who report a faulty product.
+---
+
+- Confirm what happened in one sentence.
+- Ask for the order number if it's missing.
+- Explain that we'll look into the case once we have the order number.
+- Write the reply as a draft. Only promise a new product or a refund if it has already been approved.
+```
+
+Save. The skill only holds rules Claude can't know. Claude already knows how to write a friendly email.
+
+### Use the skill with Microsoft 365
+
+<p class="course-time">6:54 in the video</p>
+
+This step needs the connector and the test email from episode 5. Ask about today's emails, then ask for a draft without mentioning the skill:
+
+```text
+Draft a short reply to the customer who reported a faulty product. Do not send it.
+```
+
+Open the steps and check that Claude loaded `customer-replies` because the task fits its description. The draft should ask for the order number and promise nothing. In Outlook, it lies unsent under the customer's email.
+
+### Upload a skill someone else made
+
+<p class="course-time">8:02 in the video</p>
+
+If you get a plugin as a file, from a colleague or from the internet, upload it under **Plugins → Add → Upload plugin**. Only upload plugins you trust, because Anthropic doesn't check what they do.
+
+A skill with `disable-model-invocation: true` in `SKILL.md` can't be started by Claude, and Claude doesn't even see its description. You start it yourself with a slash and its name. That suits skills you only want to use when you decide.
+
+Write down the routines and experience that only you and your colleagues have. That's where a skill helps the most.
+{ .course-takeaway }
+
+## Schedule Tasks and Review the Results { #scheduled-tasks }
+
+<p class="course-section-label">Episode 07 · Scheduled tasks and tips</p>
+
+<!-- video:film-07 -->
+
+A scheduled task runs the same instructions at set times, without you starting them. In the video, a task checks Outlook every morning at eight for customer emails about faulty products. It uses the Microsoft 365 connector from episode 5. If you don't see **Scheduled** in the menu, the feature may not be available on your account.
+
+### Create the task
+
+<p class="course-time">0:58 in the video</p>
+
+1. Click **Scheduled** in the menu on the left, then **New task** and **Set up manually**.
+2. Name the task `Morning Product Complaints` and paste the instructions. Change the time zone to your own.
+
+    ```text
+    Check my Outlook inbox for customer emails about faulty products received since 6 p.m. yesterday, Stockholm time. Briefly summarize only those emails and flag anything that needs a reply. Do not send or change any emails.
+    ```
+
+3. Choose the permissions. With **Manual**, Claude asks before using new tools. With **Auto**, the task runs without asking. With **Skip all approvals**, Claude never stops, not even for unsafe actions. The video keeps **Auto**. Nobody is at the computer to approve anything, so the instructions say that no emails may be sent or changed.
+4. Leave the model on **Default model**.
+
+### Choose when it runs
+
+<p class="course-time">1:48 in the video</p>
+
+1. Under **Trigger**, choose **Schedule**, then **Daily** and the time 8:00. The instructions only cover emails since the evening before, so with **Weekdays**, the weekend's emails would be missed.
+2. Under **Advanced settings**, leave **Require this computer** off. The task then runs in the cloud, and your computer doesn't need to be on.
+3. Check that **Microsoft 365** is listed under **Connectors**. Under **Notifications**, choose whether you want to hear when the task is done.
+4. Click **Create**.
+
+Tasks set on the hour can start a few minutes late. If the time matters, pick a time just before.
+
+### Test it and read the result
+
+<p class="course-time">3:18 in the video</p>
+
+Under the three dots on the task's card, choose **Run now**. Open the task when it's done. Under **History**, the test run is marked **Manual**.
+
+??? note "Checkpoints for the first runs"
+    The answer should only cover emails that arrived after the time in the instructions, and end by saying that nothing was sent, moved or changed. Read the first few scheduled runs too, and check that the task looks where and when you meant it to.
+
+### Tips for working with Claude
+
+<p class="course-time">4:03 in the video</p>
+
+The video ends with six tips. When an answer goes wrong, it's rarely the model that falls short. More often, Claude hasn't been told what you want to achieve, or doesn't have the material it needs.
+
+1. **Say what the goal is.** The clearer the goal, the easier it is for Claude to reach it, and for you to judge the result. For things like an email, say who will read it, what form it should take and what has already been decided.
+2. **Give the right material.** The right information, in the right amount, at the right time. Start with what's needed and add more if the answer is missing something. Too much at once can make the answers worse.
+3. **Let Claude ask questions.** It helps when you know the goal but not the way there, and it catches what you forgot to mention. Before Claude starts, ask:
+
+    ```text
+    Do you have any questions for me? Is there anything I've forgotten to think about?
+    ```
+
+4. **Steer along the way.** Take a larger task in parts and look at each part before you move on. Then you can correct the course while it's still easy.
+5. **When you get stuck,** say exactly what should change and what should stay. If it worked before but doesn't anymore, start a new chat and bring the goal, the material and what you've learned. If that's not enough, raise the effort first, then switch to a bigger model.
+6. **Judge what you get back.** Asking whether something is perfect almost always gets you suggestions, and following them all can put you in a loop. Ask for an assessment instead:
+
+    ```text
+    How good is this? Is it good enough for what I'll use it for? What improvements would you suggest?
+    ```
+
+    Always read what you'll use, and check numbers, names and dates against the source.
+
+Start with tasks that come back regularly and where a mistake doesn't cost much. When a task works well in a chat, you can schedule it.
+{ .course-takeaway }
+
+## Practice files { #practice-files }
+
+All the material in one place. Choose the starter folder if you want the folder structure from the projects episode. Every report can also be downloaded as a separate PDF.
+
+| File | Use |
 | --- | --- |
-| [Kvartalsrapporter, startmapp, ZIP](downloads/film-04/kvartalsrapporter-start.zip) | Packa upp och använd när du skapar projektet i avsnitt 4. |
-| [Kvartalsrapport Q2 2025, PDF](downloads/film-04/kvartalsrapport-q2-2025.pdf) | Jämförelseunderlag för Q2. Ingår i startmappen. |
-| [Kvartalsrapport Q2 2026, PDF](downloads/film-04/kvartalsrapport-q2-2026.pdf) | Underlag för Q2-presentationen. Ingår i startmappen. |
-| [Kvartalsrapport Q3 2025, PDF](downloads/film-04/kvartalsrapport-q3-2025.pdf) | Jämförelseunderlag för Q3. Ingår i startmappen. |
-| [Kvartalsrapport Q3 2026, PDF](downloads/film-03/kvartalsrapport-q3-2026.pdf) | Rapporten du sammanfattar i avsnitt 3. Lägg till den separat under projektövningen i avsnitt 4. |
-| [Testmejl ”Faulty product”, TXT](downloads/film-05/faulty-product.txt) | Använd i Outlook-övningen eller bifoga i en chatt i avsnitt 5. |
+| [Quarterly reports, starter folder, ZIP](downloads/film-04/kvartalsrapporter-start.zip) | Unzip and use when you create the project in episode 4. |
+| [Quarterly report Q2 2025, PDF](downloads/film-04/kvartalsrapport-q2-2025.pdf) | Comparison for Q2. Included in the starter folder. |
+| [Quarterly report Q2 2026, PDF](downloads/film-04/kvartalsrapport-q2-2026.pdf) | Source for the Q2 deck. Included in the starter folder. |
+| [Quarterly report Q3 2025, PDF](downloads/film-04/kvartalsrapport-q3-2025.pdf) | Comparison for Q3. Included in the starter folder. |
+| [Quarterly report Q3 2026, PDF](downloads/film-03/kvartalsrapport-q3-2026.pdf) | The report you summarise in episode 3. Add it separately in the projects exercise in episode 4. |
+| [Test email "Faulty product", TXT](downloads/film-05/faulty-product.txt) | For the Outlook exercise, or attach it in a chat, in episode 5. Also used in episodes 6 and 7. |
+| [Meeting notes, TXT](downloads/film-06/meeting-notes-double-scanning.txt) | Notes in Swedish for the team update in episode 6. |
+
+The reports and notes are in Swedish, as in the videos. Claude can read them and answer in English.
 
 <div class="course-closing" markdown="1">
 
-### Prova med en egen uppgift
+### Try it with your own task
 
-Välj något litet från ditt arbete. Beskriv målet, lägg till det underlag du får använda och bestäm hur du ska kontrollera resultatet. Förbättra sedan svaret i samtalet.
+The best way to learn is to try it yourself. Pick something small from your work that comes back regularly and where a mistake doesn't cost much. Describe the goal, add the material you're allowed to use and decide how you'll check the result. Then improve the answer in the conversation.
 
-[Tillbaka till kursstarten](#claude-i-praktiken)
+[Back to the start](#claude-app-fundamentals)
 
 </div>

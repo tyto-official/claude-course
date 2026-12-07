@@ -6,7 +6,7 @@ document.addEventListener("click", (event) => {
   if (!/^[A-Za-z0-9_-]{11}$/.test(id)) return;
 
   const frame = document.createElement("iframe");
-  frame.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`;
+  frame.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&hl=en`;
   frame.title = button.dataset.videoTitle;
   frame.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
   frame.allowFullscreen = true;
