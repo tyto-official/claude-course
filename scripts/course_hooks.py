@@ -1,5 +1,6 @@
-"""Render the course's video slots from data/videos.yml."""
+"""Version the course stylesheet and render video slots from data/videos.yml."""
 
+from hashlib import sha256
 from html import escape
 from pathlib import Path
 import re
@@ -13,6 +14,16 @@ ROOT = Path(__file__).resolve().parents[1]
 VIDEO_ID = re.compile(r"[A-Za-z0-9_-]{11}\Z")
 MARKER = re.compile(r"<!-- video:(film-\d{2}) -->")
 VIDEOS = {}
+
+
+def on_config(config):
+    stylesheet = "stylesheets/course.css"
+    if stylesheet in config.extra_css:
+        version = sha256((Path(config.docs_dir) / stylesheet).read_bytes()).hexdigest()[:12]
+        config.extra_css = [
+            f"{path}?v={version}" if path == stylesheet else path for path in config.extra_css
+        ]
+    return config
 
 
 def youtube_id(value):
