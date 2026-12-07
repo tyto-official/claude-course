@@ -1,0 +1,18 @@
+# Ange en YouTube-länk eller ett video-id när filmen är uppladdad.
+# null visar texten "Videon kommer snart" utan att ladda någon spelare.
+film-01:
+  title: Från modell till agent
+  duration: "10:13"
+  youtube: null
+film-02:
+  title: Claude och Copilot
+  duration: "9:12"
+  youtube: null
+film-03:
+  title: Lär känna Claude-appen
+  duration: "10:47"
+  youtube: null
+film-04:
+  title: Arbeta i projekt
+  duration: "12:33"
+  youtube: null
