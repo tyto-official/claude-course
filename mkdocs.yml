@@ -2,12 +2,11 @@ site_name: Claude – grundkurs
 site_description: Lär känna Claude med korta filmer, praktiska övningar och filer att prova med.
 site_author: Joel Thyberg
 site_url: https://tyto-official.github.io/claude-course/
-repo_url: https://github.com/tyto-official/claude-course
-edit_uri: ""
 copyright: Joel Thyberg · TyTo
 
 theme:
   name: material
+  custom_dir: overrides
   language: sv
   font: false
   icon:
@@ -15,7 +14,6 @@ theme:
   features:
     - content.code.copy
     - navigation.top
-    - toc.follow
   palette:
     scheme: default
     primary: custom
@@ -42,7 +40,6 @@ extra:
 
 markdown_extensions:
   - attr_list
-  - admonition
   - md_in_html
   - toc:
       permalink: true

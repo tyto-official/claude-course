@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block site_nav %}
+  {% if page and page.toc %}
+    <aside class="course-sidebar">
+      <details class="course-contents" data-course-contents>
+        <summary>Innehåll</summary>
+        <nav aria-label="Innehållsförteckning">
+          <ul>
+            {% for section in page.toc %}
+              <li><a href="{{ section.url }}">{{ section.title }}</a></li>
+            {% endfor %}
+          </ul>
+        </nav>
+      </details>
+    </aside>
+  {% endif %}
+{% endblock %}

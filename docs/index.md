@@ -1,7 +1,5 @@
 ---
 title: Claude i praktiken
-hide:
-  - navigation
 ---
 
 <div class="course-hero" markdown="1">
@@ -73,8 +71,8 @@ Tänk dig att du vill jämföra tre offerter och få en tabell med priser och vi
 
 Du behöver inte öppna appen ännu. Försök beskriva uppgiften så att det går att avgöra när den är klar.
 
-!!! tip "Ta med dig"
-    Ett säkert formulerat svar kan innehålla fel. Kontrollera uppgifter som spelar roll mot underlaget. Instruktioner hjälper modellen att göra rätt, men ersätter inte behörigheter och kontroller.
+Ett säkert formulerat svar kan innehålla fel. Kontrollera uppgifter som spelar roll mot underlaget. Instruktioner hjälper modellen att göra rätt, men ersätter inte behörigheter och kontroller.
+{ .course-takeaway }
 
 ## Claude och Copilot { #claude-och-copilot }
 
@@ -101,8 +99,8 @@ Vilka funktioner du ser beror bland annat på konto, licens och organisationens 
 
 Välj en återkommande uppgift från ditt arbete. Skriv ner vilket underlag som behövs och vilket resultat du vill få. Använd sedan frågorna ovan för att bedöma vilken app som passar uppgiften.
 
-!!! tip "Ta med dig"
-    Modellnamnet berättar inte allt. Se också vilket underlag och vilka verktyg appen faktiskt kan använda.
+Modellnamnet berättar inte allt. Se också vilket underlag och vilka verktyg appen faktiskt kan använda.
+{ .course-takeaway }
 
 ## Lär känna Claude-appen { #lar-kanna-claude-appen }
 
@@ -179,8 +177,8 @@ How can I start a team meeting?
 ??? note "Kontrollpunkter för övningsrapporten"
     På sidan 3 står det att Lyserno skickade 2 490 kollin, varav 2 422 kom i tid. Det är 97,3 procent, under målet på 98 procent. September stod för 36 av kvartalets 68 sena leveranser. Kontrollera också att Claude inte påstår sig veta något som rapporten inte säger.
 
-!!! tip "Ta med dig"
-    Fortsätt i samma chatt när du förbättrar samma uppgift. Börja gärna en ny chatt när du byter ämne.
+Fortsätt i samma chatt när du förbättrar samma uppgift. Börja gärna en ny chatt när du byter ämne.
+{ .course-takeaway }
 
 ## Arbeta i projekt { #arbeta-i-projekt }
 
@@ -263,8 +261,8 @@ Looking at both presentations, how did our delivery performance change from Q2 t
 
     Mellan Q2 och Q3 2026 ökade volymen från 2 340 till 2 490 kollin, medan andelen i tid sjönk från 97,9 till 97,3 procent. Båda kvartalen låg under målet på 98 procent. Har Claude angett en orsak till en enskild månads förseningar? Se efter om rapporten faktiskt delar upp orsakerna per månad.
 
-!!! tip "Ta med dig"
-    Lägg gemensamt underlag och återkommande instruktioner i projektet. Kontrollera varje nytt resultat även när tidigare uppgifter blev rätt.
+Lägg gemensamt underlag och återkommande instruktioner i projektet. Kontrollera varje nytt resultat även när tidigare uppgifter blev rätt.
+{ .course-takeaway }
 
 ## Koppla Claude till Microsoft 365 { #koppla-microsoft-365 }
 
