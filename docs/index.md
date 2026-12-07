@@ -6,24 +6,33 @@ hide:
 
 <div class="course-hero" markdown="1">
 
-<p class="course-eyebrow">TyTo · Grundutbildning med Joel Thyberg</p>
+<div class="course-hero__copy" markdown="1">
+
+<p class="course-eyebrow">Grundkurs med Joel Thyberg</p>
 
 # Claude i praktiken
 
-Förstå grunderna, hitta i appen och prova med eget underlag. Här finns filmerna, instruktionerna och filerna du behöver för att följa med.
+Förstå hur en AI-agent arbetar, prova själv i Claude-appen och bygg ett projekt med samma underlag som i filmen.
 
-<div class="course-facts"><span>4 avsnitt</span><span>43 minuter film</span><span>Öva i egen takt</span></div>
+<p class="course-facts">5 avsnitt · 49 minuter film</p>
 
 [Börja med grunderna](#fran-modell-till-agent){ .md-button .md-button--primary }
 [Hämta övningsfiler](#ovningsfiler){ .md-button }
 
 </div>
 
+<figure class="course-hero__art">
+  <img src="assets/kitchen.webp" alt="En handritad kock vid arbetsbänken med en orderlapp, en receptbok och en ugn." width="760" height="580" fetchpriority="high">
+  <figcaption>Bilden kommer från film 1, Från modell till agent.</figcaption>
+</figure>
+
+</div>
+
 <div class="course-intro" markdown="1">
 
-Se ett avsnitt och prova sedan själv. Du behöver inga förkunskaper om AI. För de praktiska övningarna behöver du ett Claude-konto och tillgång till funktionerna som används i filmen. Lyserno, företaget i övningarna, är påhittat.
+Se filmen, hämta underlaget och kopiera frågorna när du vill prova själv. Filmerna är på engelska med svensk undertext. Därför står frågorna på engelska även här. Lyserno, företaget i övningarna, är påhittat.
 
-Filmerna publiceras här när de finns på YouTube. Du kan redan nu läsa avsnitten och använda övningsmaterialet.
+Du behöver ett Claude-konto för att följa med i appen. Samma fråga kan ge ett annat svar än i filmen. Använd kontrollpunkterna för att jämföra innehållet med underlaget.
 
 </div>
 
@@ -32,6 +41,7 @@ Filmerna publiceras här när de finns på YouTube. Du kan redan nu läsa avsnit
   <a href="#claude-och-copilot"><span class="course-outline__number">02</span><span><strong>Claude och Copilot</strong><small>Samma modell, olika förutsättningar · 9:12</small></span></a>
   <a href="#lar-kanna-claude-appen"><span class="course-outline__number">03</span><span><strong>Lär känna Claude-appen</strong><small>Din första chatt och ditt första dokument · 10:47</small></span></a>
   <a href="#arbeta-i-projekt"><span class="course-outline__number">04</span><span><strong>Arbeta i projekt</strong><small>Underlag, instruktioner och återkommande arbete · 12:33</small></span></a>
+  <a href="#koppla-microsoft-365"><span class="course-outline__number">05</span><span><strong>Koppla Claude till Microsoft 365</strong><small>Sök efter och svara på ett testmejl · 5:54</small></span></a>
 </nav>
 
 ## Från modell till agent { #fran-modell-till-agent }
@@ -106,22 +116,47 @@ I filmen tittar vi på modellval, filuppladdning, historik och inställningar. N
 
 ### Skriv din första fråga
 
+<p class="course-time">3:16 i filmen</p>
+
 Starta en ny chatt och be om ett kort mejlutkast:
 
 ```text
-Write a short email inviting my team to a meeting about deliveries
-to Lyserno's showrooms. Leave the date and time blank.
+Draft a short email inviting the team to a meeting about Lyserno's showroom deliveries. Leave the date and time blank.
 ```
 
-Fortsätt i samma chatt:
+Klicka på **Edit** vid din första fråga och lägg till den här meningen sist. Skicka frågan igen.
+
+```text
+Sign the email with my name, Joel.
+```
+
+Fortsätt sedan med en ny fråga i samma chatt:
 
 ```text
 Make it shorter and friendlier. Keep the date and time blank.
 ```
 
-Lägg till ditt namn eller ändra tonen. Lägg märke till att du kan styra vidare i samtalet utan att skriva om hela uppgiften.
+Kontrollera att mejlet blev kortare, att datum och tid fortfarande är tomma och att namnet står kvar.
+
+### Prova diktering och röstläge
+
+<p class="course-time">5:06 i filmen</p>
+
+Klicka på mikrofonen och säg det här. Claude skriver in orden i chattrutan så att du kan läsa dem innan du skickar.
+
+```text
+Write a short note to my team. Say they did a good job.
+```
+
+Öppna sedan röstläget och prova samma fråga som i filmen:
+
+```text
+How can I start a team meeting?
+```
 
 ### Sammanfatta en rapport
+
+<p class="course-time">6:05 i filmen</p>
 
 [Hämta kvartalsrapporten för Q3 2026](downloads/film-03/kvartalsrapport-q3-2026.pdf){ .md-button download="kvartalsrapport-q3-2026.pdf" }
 
@@ -129,22 +164,20 @@ Lägg till ditt namn eller ändra tonen. Lägg märke till att du kan styra vida
 2. Be Claude sammanfatta den:
 
     ```text
-    Summarise the attached report in English in five short bullet points
-    for a colleague who missed the meeting. Use only the report.
+    Summarise this Swedish report in English in five short bullet points for a colleague who missed the meeting.
     ```
 
 3. Kontrollera siffrorna i svaret mot rapporten. Titta särskilt på antal kollin och andelen leveranser i tid.
 4. Be om ett dokument som går att dela:
 
     ```text
-    Turn this summary into a one-page document called Lyserno Q3 Brief.
-    Keep the key figures and make the next steps easy to find.
+    Turn this summary into an editable one-page document titled 'Lyserno Q3 Brief'.
     ```
 
 Öppna resultatet och prova att redigera eller ladda ner det om funktionen finns på ditt konto.
 
 ??? note "Kontrollpunkter för övningsrapporten"
-    Rapporten för Q3 2026 anger 2 490 kollin och 97,3 procent leveranser i tid. Jämför även ordval och slutsatser med rapporten. Ett svar kan ha rätt totalsiffror men ändå dra en slutsats som underlaget inte stödjer.
+    På sidan 3 står det att Lyserno skickade 2 490 kollin, varav 2 422 kom i tid. Det är 97,3 procent, under målet på 98 procent. September stod för 36 av kvartalets 68 sena leveranser. Kontrollera också att Claude inte påstår sig veta något som rapporten inte säger.
 
 !!! tip "Ta med dig"
     Fortsätt i samma chatt när du förbättrar samma uppgift. Börja gärna en ny chatt när du byter ämne.
@@ -162,63 +195,62 @@ Filmen visar projektvyn med ett huvudsamtal och trådar. Huvudsamtalet kan lämn
 ### Förbered underlaget
 
 [Hämta startmappen med kvartalsrapporter](downloads/film-04/kvartalsrapporter-start.zip){ .md-button .md-button--primary download="kvartalsrapporter-start.zip" }
-[Hämta nästa rapport: Q3 2026](downloads/film-03/kvartalsrapport-q3-2026.pdf){ .md-button download="kvartalsrapport-q3-2026.pdf" }
 
-Packa upp zip-filen på datorn. Mappen `Kvartalsrapporter` innehåller rapporterna för Q2 2025, Q2 2026 och Q3 2025. Vänta med Q3 2026 tills det är dags att lägga till nästa kvartal.
+Packa upp zip-filen. Mappen `Kvartalsrapporter` innehåller tre PDF:er i undermapparna `Q2` och `Q3`. Om du vill hämta dem en och en finns de under [övningsfiler](#ovningsfiler). Rapporten för Q3 2026 lägger du till senare, precis som i filmen.
 
 ### Skapa projektet
 
-1. Öppna Projects och välj att skapa ett nytt projekt.
-2. Ge det namnet `Lyserno – Quarterly Delivery Review`.
+<p class="course-time">3:44 i filmen</p>
+
+1. Öppna **Projects** och klicka på **New project**.
+2. Ge projektet namnet `Lyserno - Quarterly Delivery Review`.
 3. Beskriv arbetet:
 
     ```text
     Prepare our showroom delivery review for each quarterly operations meeting.
     ```
 
-4. Lägg till den uppackade mappen `Kvartalsrapporter` som underlag.
-5. Lägg till en projektinstruktion:
+4. Välj **Context → + → Upload folder**, välj den uppackade mappen `Kvartalsrapporter` och klicka på **Create project**.
+5. Öppna projektets inställningar via kugghjulet. Lägg in följande under **Memory → Project instructions** och spara:
 
     ```text
-    Keep the quarterly slide decks visually consistent.
-    Use the same colours, fonts and layout as the previous deck
-    when one is available.
+    Keep the quarterly slide decks visually consistent. Use the same colours, fonts and layout as the previous deck when one is available.
     ```
 
 ### Gör genomgången för Q2
 
+<p class="course-time">6:56 i filmen</p>
+
 Skriv i projektets huvudsamtal:
 
 ```text
-Prepare a five-slide deck for our Q2 operations meeting.
-Compare Q2 2026 with Q2 2025. Cover the headline result, shipment volume,
-monthly on-time delivery against the 98% target, reasons for delays,
-and two questions for the team to discuss.
+Prepare a five-slide deck for our Q2 operations meeting. Compare Q2 2026 with Q2 2025. Cover the headline result, shipment volume, monthly on-time delivery against the 98% target, reasons for delays, and two questions for the team to discuss.
 ```
 
 Följ arbetet i tråden om projektvyn har den funktionen. När presentationen är klar kontrollerar du siffrorna mot rapporterna och granskar att bilderna går att läsa.
 
-Prova att ändra en av diskussionsfrågorna direkt i tråden:
+Öppna sedan tråden under **Threads** och prova att ändra den första diskussionsfrågan på bild 5:
 
 ```text
-The carrier will join our meeting. On slide 5, replace the first discussion
-question with: "Did our pickup schedule match the busiest days in June?"
+The carrier will join our meeting. On slide 5, replace the first discussion question with: "Did our pickup schedule match the busiest days in June?"
 ```
 
 ### Kom tillbaka nästa kvartal
 
-Lägg till rapporten för Q3 2026 i projektets underlag. Be sedan om nästa presentation:
+<p class="course-time">9:58 i filmen</p>
+
+[Hämta rapporten för Q3 2026](downloads/film-03/kvartalsrapport-q3-2026.pdf){ .md-button download="kvartalsrapport-q3-2026.pdf" }
+
+Lägg till rapporten i mappen `Q3` i projektets **Context**. Be sedan om nästa presentation i huvudsamtalet:
 
 ```text
-The Q3 report is now in. Create a new five-slide deck for our Q3 operations
-meeting. Compare Q3 2026 with Q3 2025.
+The Q3 report is now in. Create a new five-slide deck for our Q3 operations meeting. Compare Q3 2026 with Q3 2025.
 ```
 
 Jämför presentationerna. Följde Claude instruktionen om färger, typsnitt och upplägg? Kontrollera sedan slutsatsen över båda kvartalen:
 
 ```text
-Looking at both presentations, how did our delivery performance change
-from Q2 to Q3 in 2026? Give me one takeaway for the next operations meeting.
+Looking at both presentations, how did our delivery performance change from Q2 to Q3 in 2026? Give me one takeaway for the next operations meeting.
 ```
 
 ??? note "Kontrollpunkter för kvartalsrapporterna"
@@ -229,19 +261,66 @@ from Q2 to Q3 in 2026? Give me one takeaway for the next operations meeting.
     | Q3 2025 | 2 310 | 96,3 % | 86 |
     | Q3 2026 | 2 490 | 97,3 % | 68 |
 
-    Målet i övningen är 98 procent leveranser i tid. Procentsiffrorna i rapporterna är avrundade.
+    Mellan Q2 och Q3 2026 ökade volymen från 2 340 till 2 490 kollin, medan andelen i tid sjönk från 97,9 till 97,3 procent. Båda kvartalen låg under målet på 98 procent. Har Claude angett en orsak till en enskild månads förseningar? Se efter om rapporten faktiskt delar upp orsakerna per månad.
 
 !!! tip "Ta med dig"
     Lägg gemensamt underlag och återkommande instruktioner i projektet. Kontrollera varje nytt resultat även när tidigare uppgifter blev rätt.
 
+## Koppla Claude till Microsoft 365 { #koppla-microsoft-365 }
+
+<p class="course-section-label">Avsnitt 05 · Connectors och Outlook</p>
+
+<!-- video:film-05 -->
+
+Med en connector kan Claude till exempel leta upp mejl i Outlook. I filmen kopplar vi Microsoft 365, letar upp ett mejl och svarar i samma tråd. För att göra exakt som i filmen behöver du ett testkonto där kopplingen och verktyget för att skicka mejl är tillåtna. [Läs om Microsoft 365-kopplingen hos Anthropic](https://support.claude.com/en/articles/15183774-connect-to-microsoft-365).
+
+### Förbered testmejlet
+
+<p class="course-time">1:51 i filmen</p>
+
+[Hämta exempelmejlet ”Faulty product”](downloads/film-05/faulty-product.txt){ .md-button download="faulty-product.txt" }
+
+1. Skicka övningsmejlet till en Outlook-inkorg du använder för test. Använd ämnesraden `Faulty product` och se till att mejlet kom in i dag, eftersom frågan i filmen söker på dagens mejl.
+2. Följ filmen via **Plugins → Connectors → Show all → Microsoft 365**. Välj **Add** och logga in med testkontot. Om kopplingen är spärrad kan du göra övningen utan Outlook längre ner.
+
+### Hitta mejlet och svara
+
+<p class="course-time">3:44 i filmen</p>
+
+Starta en ny chatt. Kopiera frågan från filmen:
+
+```text
+What emails did I get in Outlook today? Give me a quick summary and flag anything that needs a reply.
+```
+
+Kontrollera att Claude hittar `Faulty product` och att svaret gäller lampan som har slutat fungera. Om du vill följa även sändningssteget i filmen, kontrollera först att både avsändare och mottagare är dina testkonton. Den här frågan kan skicka ett riktigt mejl:
+
+```text
+Reply to that email. Keep it short and say we'll look into it today and get back to them by noon tomorrow.
+```
+
+Öppna **Skickat** i Outlook och kontrollera att svaret ligger i samma tråd. Om du hellre granskar ett utkast, använd frågan nedan i stället.
+
+### Prova utan att skicka något
+
+Öppna en ny chatt och bifoga exempelmejlet. Uppgiften går att göra även utan en Outlook-koppling.
+
+```text
+Summarise the attached email and tell me if it needs a reply. Draft a short reply saying we'll look into it today and get back by noon tomorrow. Do not send anything.
+```
+
 ## Övningsfiler { #ovningsfiler }
 
-Alla filer nedan hör till det påhittade företaget Lyserno. Samma rapport för Q3 2026 används i både avsnitt 3 och 4.
+Här är underlaget samlat. Välj startpaketet om du vill ha mappstrukturen från projektfilmen. Alla rapporter går också att hämta som enskilda PDF:er.
 
 | Fil | Användning |
 | --- | --- |
-| [Kvartalsrapport Q3 2026, PDF](downloads/film-03/kvartalsrapport-q3-2026.pdf) | Sammanfatta rapporten i avsnitt 3. Lägg till den som nytt underlag i avsnitt 4. |
 | [Kvartalsrapporter, startmapp, ZIP](downloads/film-04/kvartalsrapporter-start.zip) | Packa upp och använd när du skapar projektet i avsnitt 4. |
+| [Kvartalsrapport Q2 2025, PDF](downloads/film-04/kvartalsrapport-q2-2025.pdf) | Jämförelseunderlag för Q2. Ingår i startmappen. |
+| [Kvartalsrapport Q2 2026, PDF](downloads/film-04/kvartalsrapport-q2-2026.pdf) | Underlag för Q2-presentationen. Ingår i startmappen. |
+| [Kvartalsrapport Q3 2025, PDF](downloads/film-04/kvartalsrapport-q3-2025.pdf) | Jämförelseunderlag för Q3. Ingår i startmappen. |
+| [Kvartalsrapport Q3 2026, PDF](downloads/film-03/kvartalsrapport-q3-2026.pdf) | Rapporten du sammanfattar i avsnitt 3. Lägg till den separat under projektövningen i avsnitt 4. |
+| [Testmejl ”Faulty product”, TXT](downloads/film-05/faulty-product.txt) | Använd i Outlook-övningen eller bifoga i en chatt i avsnitt 5. |
 
 <div class="course-closing" markdown="1">
 

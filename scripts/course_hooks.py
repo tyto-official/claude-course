@@ -42,10 +42,11 @@ def youtube_id(value):
 def on_pre_build(config):
     global VIDEOS
     VIDEOS = yaml.safe_load((ROOT / "data/videos.yml").read_text(encoding="utf-8"))
-    expected = {f"film-{number:02}" for number in range(1, 5)}
-    if not isinstance(VIDEOS, dict) or set(VIDEOS) != expected:
-        raise PluginError("data/videos.yml måste innehålla film-01 till film-04.")
+    if not isinstance(VIDEOS, dict) or not VIDEOS:
+        raise PluginError("data/videos.yml måste innehålla minst en film.")
     for key, video in VIDEOS.items():
+        if not isinstance(key, str) or not re.fullmatch(r"film-\d{2}", key):
+            raise PluginError(f"Ogiltigt filmnummer: {key}")
         if not isinstance(video, dict) or not video.get("title") or not video.get("duration"):
             raise PluginError(f"Titel eller längd saknas för {key}.")
         if video.get("youtube") is not None:
@@ -53,6 +54,11 @@ def on_pre_build(config):
 
 
 def on_page_markdown(markdown, page, config, files):
+    if page.file.src_uri == "index.md":
+        markers = MARKER.findall(markdown)
+        if sorted(markers) != sorted(VIDEOS):
+            raise PluginError("Varje film i data/videos.yml måste ha exakt en plats på kurssidan.")
+
     def render(match):
         key = match.group(1)
         if key not in VIDEOS:
@@ -66,10 +72,8 @@ def on_page_markdown(markdown, page, config, files):
             return (
                 f'<div class="course-video course-video--pending" role="note" '
                 f'aria-label="{title}: videon kommer snart">'
-                '<span class="course-video__symbol" aria-hidden="true">▷</span>'
-                f'<span class="course-video__caption">{caption}</span>'
-                '<p class="course-video__title">Videon kommer snart</p>'
-                '<p>Läs och prova själv med materialet nedan under tiden.</p></div>'
+                f'<p class="course-video__caption">{caption}</p>'
+                '<p class="course-video__title">Videon kommer snart</p></div>'
             )
         identifier = youtube_id(video["youtube"])
         return (
