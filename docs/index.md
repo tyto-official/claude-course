@@ -379,9 +379,43 @@ Open the steps and check that Claude loaded `customer-replies` because the task 
 
 <p class="course-time">8:02 in the video</p>
 
-If you get a plugin as a file, from a colleague or from the internet, upload it under **Plugins → Add → Upload plugin**. Only upload plugins you trust, because Anthropic doesn't check what they do.
+[Download the Unslop skill](downloads/film-06/unslop/SKILL.md){ .md-button download="SKILL.md" }
+
+This is the file from the video. Unslop has rules that remove typical AI phrasing from a text. It's a single `SKILL.md`, so you can open it in a text editor and read it before you upload it.
+
+1. Open **Plugins** and choose **Add → Upload plugin**.
+2. Drag in `SKILL.md`. The preview shows the name `unslop` and the description "Cut AI tells from any writing."
+3. Click **Upload**.
+4. Open **Files**. The app has put the skill in a plugin, and `SKILL.md` shows **Disable model invocation: true**.
+
+You can upload a plugin or a skill you get from a colleague or from the internet the same way. Only upload the ones you trust, because Anthropic doesn't check what they do.
 
 A skill with `disable-model-invocation: true` in `SKILL.md` can't be started by Claude, and Claude doesn't even see its description. You start it yourself with a slash and its name. That suits skills you only want to use when you decide.
+
+### Start the skill with a slash
+
+<p class="course-time">8:44 in the video</p>
+
+Start a new chat. Type a slash, choose **unslop** in the list and paste the text below after it. If you only write the name without the slash, Claude can't find the skill.
+
+```text
+Rewrite this internal email in plain English.
+
+Hi team,
+
+As part of our ongoing efforts to improve the accuracy of our stock records, we will be carrying out a stock count in the showroom on Thursday. In order to give the team enough time to complete the count, the showroom will open at 11 a.m. instead of 9 a.m.
+
+It is important to note that all items waiting to be returned should be moved to the back room by 4 p.m. on Wednesday. Please leave the return labels attached so that we can identify the items later.
+
+Emma will send out the stock count sheet on Wednesday afternoon. If the number on the sheet does not match what you count, record both numbers and let Emma know before noon on Thursday.
+
+Thank you for your continued cooperation.
+```
+
+Open the steps above the answer and check that Claude loaded `unslop`.
+
+??? note "Checkpoints for the email"
+    The new email should be shorter and more direct, and every fact should still be there: the stock count on Thursday, the showroom opening at 11 a.m. instead of 9 a.m., returns in the back room by 4 p.m. on Wednesday with the labels left on, and differences reported to Emma before noon on Thursday. Phrases like "It is important to note that" and "In order to" should be gone.
 
 Write down the routines and experience that only you and your colleagues have. That's where a skill helps the most.
 { .course-takeaway }
@@ -468,6 +502,7 @@ All the material in one place. Choose the starter folder if you want the folder 
 | [Quarterly report Q3 2026, PDF](downloads/film-03/kvartalsrapport-q3-2026.pdf) | The report you summarise in episode 3. Add it separately in the projects exercise in episode 4. |
 | [Test email "Faulty product", TXT](downloads/film-05/faulty-product.txt) | For the Outlook exercise, or attach it in a chat, in episode 5. Also used in episodes 6 and 7. |
 | [Meeting notes, TXT](downloads/film-06/meeting-notes-double-scanning.txt) | Notes in Swedish for the team update in episode 6. |
+| [Unslop skill, SKILL.md](downloads/film-06/unslop/SKILL.md) | The skill you upload under Plugins in episode 6. |
 
 The reports and notes are in Swedish, as in the videos. Claude can read them and answer in English.
 

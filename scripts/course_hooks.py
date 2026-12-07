@@ -1,5 +1,5 @@
-"""Version the course stylesheet and build the episode list, the course facts and the
-video players from data/videos.yml."""
+"""Version the course stylesheet, offer Markdown practice files as downloads, and build the
+episode list, the course facts and the video players from data/videos.yml."""
 
 from hashlib import sha256
 from html import escape
@@ -9,6 +9,7 @@ from urllib.parse import parse_qs, urlparse
 
 import yaml
 from mkdocs.exceptions import PluginError
+from mkdocs.structure.files import File
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -29,6 +30,21 @@ def on_config(config):
             f"{path}?v={version}" if path == stylesheet else path for path in config.extra_css
         ]
     return config
+
+
+class DownloadFile(File):
+    """A Markdown file that learners download as it is, such as a SKILL.md, not a page."""
+
+    def is_documentation_page(self):
+        return False
+
+
+def on_files(files, config):
+    for file in list(files):
+        if file.src_uri.startswith("downloads/") and file.is_documentation_page():
+            files.remove(file)
+            files.append(DownloadFile(file.src_uri, file.src_dir, file.dest_dir, file.use_directory_urls))
+    return files
 
 
 def youtube_id(value):
