@@ -117,6 +117,7 @@ body { background: var(--course-paper); }
 .course-closing h3 { margin-top: .8rem; }
 .md-nav { font-size: .73rem; }
 .md-nav__title { color: var(--course-ink); }
+.md-nav--primary > .md-nav__title { --md-default-bg-color: var(--course-paper); }
 .md-nav__link--active { color: var(--course-accent); }
 .md-typeset details.note > summary:focus-visible { outline: 2px solid var(--course-accent); outline-offset: 2px; }
 .md-footer-meta { background: #f2e7db; }
