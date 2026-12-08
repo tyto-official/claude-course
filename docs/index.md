@@ -35,7 +35,7 @@ Watch an episode, then try it yourself with the same prompts and files. You need
 
 ## From Model to Agent { #from-model-to-agent }
 
-<p class="course-section-label">Episode 01 · The basics</p>
+<p class="course-section-label">Episode 01</p>
 
 <!-- video:film-01 -->
 
@@ -67,7 +67,7 @@ An answer can sound confident and still be wrong. Check the details that matter 
 
 ## Claude and Copilot { #claude-and-copilot }
 
-<p class="course-section-label">Episode 02 · The model and the app</p>
+<p class="course-section-label">Episode 02</p>
 
 <!-- video:film-02 -->
 
@@ -95,7 +95,7 @@ The model's name doesn't tell you everything. Look at what material and tools th
 
 ## Getting Started with the Claude App { #getting-started }
 
-<p class="course-section-label">Episode 03 · Write, follow up and use files</p>
+<p class="course-section-label">Episode 03</p>
 
 <!-- video:film-03 -->
 
@@ -173,7 +173,7 @@ Stay in the same chat while you improve the same task. Start a new chat when you
 
 ## Working with Projects { #projects }
 
-<p class="course-section-label">Episode 04 · Keep recurring work together</p>
+<p class="course-section-label">Episode 04</p>
 
 <!-- video:film-04 -->
 
@@ -257,7 +257,7 @@ Put shared files and recurring instructions in the project. Check every new resu
 
 ## Connect Claude to Microsoft 365 { #connectors }
 
-<p class="course-section-label">Episode 05 · Connectors and Outlook</p>
+<p class="course-section-label">Episode 05</p>
 
 <!-- video:film-05 -->
 
@@ -303,7 +303,7 @@ A connector lets Claude act in your own account. Try it with a test account firs
 
 ## Use and Create Skills { #skills }
 
-<p class="course-section-label">Episode 06 · Skills and plugins</p>
+<p class="course-section-label">Episode 06</p>
 
 <!-- video:film-06 -->
 
@@ -422,7 +422,7 @@ Write down the routines and experience that only you and your colleagues have. T
 
 ## Schedule Tasks and Review the Results { #scheduled-tasks }
 
-<p class="course-section-label">Episode 07 · Scheduled tasks and tips</p>
+<p class="course-section-label">Episode 07</p>
 
 <!-- video:film-07 -->
 
