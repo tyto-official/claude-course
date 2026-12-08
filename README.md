@@ -50,5 +50,3 @@ The reports and meeting notes are about Lyserno, a fictional company, and are in
 ## Fonts and images
 
 Headings use Caveat, licensed under the SIL Open Font License (`docs/assets/fonts/OFL.txt`). The posters and the hero image are the episode thumbnails: the Claude app's home screen with the episode title in the message box and drawings from the videos.
-
-The repository holds only the course site and its practice files. Videos, raw recordings and local settings belong to the production and are ignored by Git.
