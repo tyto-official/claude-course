@@ -10,7 +10,7 @@ title: Claude App Fundamentals
 
 # Claude App Fundamentals
 
-Learn how an AI agent works, then follow along in the Claude app: chats, projects, connectors, skills and scheduled tasks. Each episode comes with the prompts and files used in the video.
+Learn how an AI agent works, then follow along in the Claude app: chats, projects, connectors, skills and scheduled tasks. Episodes 3 to 7 come with the prompts and files used in the videos.
 
 <!-- course:facts -->
 
@@ -71,7 +71,7 @@ An answer can sound confident and still be wrong. Check the details that matter 
 
 <!-- video:film-02 -->
 
-A model and an app are different things. Anthropic makes the Claude models and the apps that use them. Copilot is Microsoft's name for several AI products, where models are one part of the system.
+A model and an app are different things. Anthropic makes the Claude models and the Claude app. Copilot is Microsoft's name for several AI products, where models are one part of the system.
 
 The same model can give different results in two apps. The instructions, tools, permissions and material around the model decide what it can do. In the kitchen picture, it's the same chef in different kitchens.
 
@@ -373,7 +373,7 @@ This step needs the connector and the test email from episode 5. Ask about today
 Draft a short reply to the customer who reported a faulty product. Do not send it.
 ```
 
-Open the steps and check that Claude loaded `customer-replies` because the task fits its description. The draft should ask for the order number and promise nothing. In Outlook, it lies unsent under the customer's email.
+Open the steps and check that Claude loaded `customer-replies` because the task fits its description. The draft should ask for the order number and promise nothing. In Outlook, the draft is saved in the customer's thread and isn't sent.
 
 ### Upload a skill someone else made
 
@@ -433,7 +433,7 @@ A scheduled task runs the same instructions at set times, without you starting t
 <p class="course-time">0:58 in the video</p>
 
 1. Click **Scheduled** in the menu on the left, then **New task** and **Set up manually**.
-2. Name the task `Morning Product Complaints` and paste the instructions. Change the time zone to your own.
+2. Name the task `Morning Product Complaints` and paste the instructions. If you're not in Sweden, change "Stockholm time" to your own time zone.
 
     ```text
     Check my Outlook inbox for customer emails about faulty products received since 6 p.m. yesterday, Stockholm time. Briefly summarize only those emails and flag anything that needs a reply. Do not send or change any emails.
@@ -460,7 +460,7 @@ Tasks set on the hour can start a few minutes late. If the time matters, pick a 
 Under the three dots on the task's card, choose **Run now**. Open the task when it's done. Under **History**, the test run is marked **Manual**.
 
 ??? note "Checkpoints for the first runs"
-    The answer should only cover emails that arrived after the time in the instructions, and end by saying that nothing was sent, moved or changed. Read the first few scheduled runs too, and check that the task looks where and when you meant it to.
+    The answer should only cover emails that arrived after the time in the instructions. If the test email from episode 5 arrived after that time, the task should find it. In the video, it had arrived before 6 p.m. the day before, so the run found nothing. Check in Outlook that nothing was sent, moved or changed. Read the first few scheduled runs too, and check that the task looks where and when you meant it to.
 
 ### Tips for working with Claude
 

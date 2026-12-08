@@ -2,7 +2,7 @@ site_name: Claude App Fundamentals
 site_description: A beginner course in the Claude app, with short videos, hands-on exercises and practice files.
 site_author: Joel Thyberg
 site_url: https://tyto-official.github.io/claude-course/
-copyright: Joel Thyberg
+copyright: "© 2026 Joel Thyberg. All rights reserved. An independent course, not made by or affiliated with Anthropic. Claude is a trademark of Anthropic."
 
 theme:
   name: material
