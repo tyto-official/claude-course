@@ -6,7 +6,7 @@ title: Claude App Fundamentals
 
 <div class="course-hero__copy" markdown="1">
 
-<p class="course-eyebrow">A beginner course with Joel Thyberg</p>
+<p class="course-eyebrow">A beginner course for LumenRadio<br>with Joel Thyberg</p>
 
 # Claude App Fundamentals
 
